@@ -89,7 +89,7 @@ Compared with the earlier versions, this refork adds current package metadata, s
 Support me on Ko-fi. This does not imply endorsement by the original authors.
 
 [![Support me on Ko-fi](https://img.shields.io/badge/Support_me_on_Ko--fi-72a4f2?style=for-the-badge&logo=kofi&logoColor=white)](https://ko-fi.com/I7L525WMJ6)
-[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/KyleMHB/Gear-Up-and-Go-Reforked)
+[![GitHub Repository](https://img.shields.io/badge/GitHub-Repository-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/kylosu/Gear-Up-and-Go-Reforked)
 
 - [Steam Workshop](https://steamcommunity.com/sharedfiles/filedetails/?id=3724312502)
 - [Previous Gear Up And Go fork](https://steamcommunity.com/sharedfiles/filedetails/?id=3530234134)
